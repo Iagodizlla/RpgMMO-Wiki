@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Combate | Wiki de Tr&#234;s Reinos</title>
+<meta name="description" content="Como funciona o dano, a Armadura, cada tipo de arma, as habilidades e a fuga.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#17506E">
+<link rel="icon" href="arquivos/figuras/monstros/slime_verde.svg" type="image/svg+xml">
+<link rel="stylesheet" href="arquivos/wiki.css">
+<script defer src="arquivos/busca.js"></script>
+<script defer src="arquivos/wiki.js"></script>
+</head>
+<body data-raiz="">
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo">
+<a class="marca" href="index.html">Tr&#234;s Reinos</a>
+<div class="busca" role="search"><label class="oculto" for="busca">Procurar na wiki</label><input id="busca" type="search" placeholder="Procurar monstro, item, lugar…" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="achados"><ul id="achados" role="listbox" hidden></ul></div>
+<button class="abre-menu" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+</header>
+<nav id="menu" class="menu" aria-label="Páginas da wiki"><section><h2>Para jogar</h2><ul><li><a href="comecar.html">Primeiros passos</a></li><li><a href="controles.html">Controles</a></li><li><a href="combate.html" aria-current="page">Combate</a></li><li><a href="niveis.html">Níveis e evoluções</a></li><li><a href="sobrevivencia.html">Fome, descanso e morte</a></li></ul></section><section><h2>Seu personagem</h2><ul><li><a href="racas/index.html">Raças</a></li><li><a href="classes.html">Classes</a></li><li><a href="entidades.html">Entidades</a></li><li><a href="conquistas.html">Conquistas</a></li></ul></section><section><h2>O mundo</h2><ul><li><a href="mapa.html">Mapa</a></li><li><a href="biomas/index.html">Biomas</a></li><li><a href="monstros/index.html">Monstros</a></li><li><a href="chefes/index.html">Chefes e Lendários</a></li><li><a href="montarias.html">Montarias</a></li><li><a href="mar.html">Barcos e pesca</a></li><li><a href="eventos.html">Eventos</a></li></ul></section><section><h2>Itens</h2><ul><li><a href="itens/index.html">Todos os itens</a></li><li><a href="receitas.html">Receitas</a></li></ul></section><section><h2>Com outros jogadores</h2><ul><li><a href="cidades.html">Cidades e economia</a></li><li><a href="guildas.html">Guildas e ruínas</a></li><li><a href="jogadores.html">Grupo, PvP e prisão</a></li></ul></section><section><h2>Sobre</h2><ul><li><a href="segredos.html">Segredos</a></li><li><a href="creditos.html">Créditos</a></li></ul></section></nav>
+<main id="conteudo">
+<h1>Combate</h1>
+<p class="abre">A luta é em tempo real e o acerto é na mira: bateu na direção certa e no alcance, acertou. Não existe golpe crítico nem chance de errar.</p>
+<h2>Dano e Armadura</h2>
+<p>O golpe tira a sua Força mais o dano da arma. A Armadura é um limite, não um desconto: se o golpe for <strong>maior</strong> que a Armadura, entra inteiro; se for igual ou menor, não tira nada.</p>
+<p class="exemplo">Golpe de 30 contra Armadura 25: tira 30. Golpe de 25 contra Armadura 25: não tira nada.</p>
+<p>Veneno, fogo e outros danos contínuos ignoram a Armadura, desde que o golpe que os causou tenha entrado.</p>
+<h2 id="armas">Armas</h2>
+<p>O material decide o dano (veja <a href="receitas.html#equipamento">a tabela</a>); o tipo decide como bate.</p>
+<div class="rolar"><table class=""><thead><tr><th scope="col">Arma</th><th class="n" scope="col">Alcance</th><th class="n" scope="col">Ritmo</th><th scope="col">Como acerta</th></tr></thead><tbody><tr><td>Espada</td><td class="n">2 m</td><td class="n">1 s</td><td>o inimigo mais perto, num leque de 60°</td></tr><tr><td>Machado</td><td class="n">2 m</td><td class="n">1,25 s</td><td>todos num leque de 120°</td></tr><tr><td>Adaga</td><td class="n">1 m</td><td class="n">0,5 s</td><td>o inimigo mais perto, num leque de 60°</td></tr><tr><td>Lança</td><td class="n">3 m</td><td class="n">1 s</td><td>o inimigo mais perto, num leque de 40°</td></tr><tr><td>Cajado</td><td class="n">15 m</td><td class="n">2,5 s</td><td>atira uma bola que explode em 3 m e pega todos; não gasta munição</td></tr><tr><td>Arco</td><td class="n">20 m</td><td class="n">2,5 s</td><td>o primeiro inimigo no caminho; 1 <a class="i r0" href="itens/madeira.html">Madeira</a> rende 5 tiros</td></tr><tr><td>Besta</td><td class="n">20 m</td><td class="n">2,5 s</td><td>o primeiro inimigo no caminho; 1 <a class="i r0" href="itens/madeira.html">Madeira</a> rende 5 tiros</td></tr></tbody></table></div>
+<h2>Habilidades</h2>
+<ul>
+<li>Nos textos, 1 rodada são 2 segundos, e "batalha" é a luta toda. Os usos voltam quando ela acaba.</li>
+<li>"Uso ilimitado" tem recarga de 6 segundos.</li>
+<li>As que agem no inimigo pedem um alvo no alcance escrito no texto (o comum é 10 m). Sem alvo escolhido, vale o inimigo mais perto. Se não tiver ninguém, não gasta nada.</li>
+<li>Passivas que enfraquecem inimigos pegam quem está a até 6 m de você.</li>
+<li>A Mana não volta durante a luta, a não ser por habilidade ou item.</li>
+</ul>
+<h2>Barreira e fuga</h2>
+<ul>
+<li>Barreira prende o inimigo num raio de 30 m. Ela tem 300 de Vida por nível e só abre quando quebra.</li>
+<li>A <a class="i r2" href="itens/bomba-de-ruptura-menor.html">Bomba de ruptura menor</a> e a <a class="i r3" href="itens/bomba-de-ruptura-epica.html">Bomba de ruptura &#233;pica</a> quebram barreiras até certo nível. A partir do nível 10, nenhum item quebra.</li>
+<li>Para fugir, fique 30 segundos sem contato e a pelo menos 50 m.</li>
+</ul>
+<h2>Monstros</h2>
+<ul>
+<li>Os agressivos atacam quem chega a 9 m (Lendários, a 18 m) e desistem se você se afasta. Os passivos só revidam.</li>
+<li>Área marcada no chão é aviso de ataque: saia dela antes que complete.</li>
+<li>Numa alcatéia, só 2 atacam o mesmo alvo ao mesmo tempo.</li>
+<li>De noite, mortos-vivos e sombrios ficam mais fortes. Veja <a href="eventos.html#noite">Noite e Eclipse</a>.</li>
+<li>O monstro que mata você vira seu <a href="eventos.html#rival">rival</a>.</li>
+</ul>
+</main>
+<footer class="pe"><p>Wiki de Tr&#234;s Reinos. Os números saem direto dos arquivos do jogo.</p></footer>
+</body>
+</html>

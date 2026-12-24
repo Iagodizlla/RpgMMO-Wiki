@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mapa | Wiki de Tr&#234;s Reinos</title>
+<meta name="description" content="O mapa do mundo com cidades, ru&#237;nas, covis, portais e biomas.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#17506E">
+<link rel="icon" href="arquivos/figuras/monstros/slime_verde.svg" type="image/svg+xml">
+<link rel="stylesheet" href="arquivos/wiki.css">
+<script defer src="arquivos/busca.js"></script>
+<script defer src="arquivos/wiki.js"></script>
+<script defer src="arquivos/mapa-dados.js"></script>
+<script defer src="arquivos/mapa.js"></script>
+</head>
+<body data-raiz="" class="do-mapa">
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo">
+<a class="marca" href="index.html">Tr&#234;s Reinos</a>
+<div class="busca" role="search"><label class="oculto" for="busca">Procurar na wiki</label><input id="busca" type="search" placeholder="Procurar monstro, item, lugar…" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="achados"><ul id="achados" role="listbox" hidden></ul></div>
+<button class="abre-menu" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+</header>
+<nav id="menu" class="menu" aria-label="Páginas da wiki"><section><h2>Para jogar</h2><ul><li><a href="comecar.html">Primeiros passos</a></li><li><a href="controles.html">Controles</a></li><li><a href="combate.html">Combate</a></li><li><a href="niveis.html">Níveis e evoluções</a></li><li><a href="sobrevivencia.html">Fome, descanso e morte</a></li></ul></section><section><h2>Seu personagem</h2><ul><li><a href="racas/index.html">Raças</a></li><li><a href="classes.html">Classes</a></li><li><a href="entidades.html">Entidades</a></li><li><a href="conquistas.html">Conquistas</a></li></ul></section><section><h2>O mundo</h2><ul><li><a href="mapa.html" aria-current="page">Mapa</a></li><li><a href="biomas/index.html">Biomas</a></li><li><a href="monstros/index.html">Monstros</a></li><li><a href="chefes/index.html">Chefes e Lendários</a></li><li><a href="montarias.html">Montarias</a></li><li><a href="mar.html">Barcos e pesca</a></li><li><a href="eventos.html">Eventos</a></li></ul></section><section><h2>Itens</h2><ul><li><a href="itens/index.html">Todos os itens</a></li><li><a href="receitas.html">Receitas</a></li></ul></section><section><h2>Com outros jogadores</h2><ul><li><a href="cidades.html">Cidades e economia</a></li><li><a href="guildas.html">Guildas e ruínas</a></li><li><a href="jogadores.html">Grupo, PvP e prisão</a></li></ul></section><section><h2>Sobre</h2><ul><li><a href="segredos.html">Segredos</a></li><li><a href="creditos.html">Créditos</a></li></ul></section></nav>
+<main id="conteudo">
+<h1 class="oculto">Mapa</h1>
+<div class="mapa">
+<canvas id="mapa" tabindex="0" role="application" aria-label="Mapa do mundo. Arraste para mover, role para aproximar. A lista ao lado tem todos os lugares."></canvas>
+<div class="zoom"><button type="button" data-zoom="1" aria-label="Aproximar">+</button><button type="button" data-zoom="-1" aria-label="Afastar">−</button><button type="button" data-zoom="0">Tudo</button></div>
+<p class="escala" aria-hidden="true"><i></i><span></span></p>
+<aside class="painel-do-mapa">
+<label>Procurar no mapa <input type="search" id="busca-no-mapa" autocomplete="off"></label>
+<fieldset><legend>Mostrar</legend><label><input type="checkbox" value="cidade" checked> <i class="marca-cidade"></i>Cidades</label><label><input type="checkbox" value="ruina" checked> <i class="marca-ruina"></i>Ruínas</label><label><input type="checkbox" value="covil" checked> <i class="marca-covil"></i>Covis</label><label><input type="checkbox" value="portal" checked> <i class="marca-portal"></i>Portais</label><label><input type="checkbox" value="campo" checked> <i class="marca-campo"></i>Campos de Chegada</label><label><input type="checkbox" value="cais" checked> <i class="marca-cais"></i>Cais</label><label><input type="checkbox" value="reinos"> Fronteiras dos reinos</label></fieldset>
+<label>Destacar bioma <select id="bioma-no-mapa"><option value="">nenhum</option><option value="planicie">Plan&#237;cies</option><option value="campo_de_flores">Campo de Flores</option><option value="floresta">Florestas</option><option value="cristal">Floresta de Cristal</option><option value="selva">Selva &#218;mida</option><option value="pantano">P&#226;ntanos</option><option value="cemiterio">Cemit&#233;rio Antigo</option><option value="montanha">Montanhas</option><option value="vulcanica">Regi&#227;o Vulc&#226;nica</option><option value="neve">Neve</option><option value="lago_gelado">Lago Gelado</option><option value="deserto">Deserto</option><option value="oasis">O&#225;sis</option><option value="canion">C&#226;nion</option><option value="salina">Salina Branca</option><option value="ruinas">Ru&#237;nas</option><option value="terras_devastadas">Terras Devastadas</option></select></label>
+<ul id="lugares"></ul>
+</aside>
+<div id="balao" hidden></div>
+</div>
+<noscript><p>O mapa precisa de JavaScript. As cidades estão em <a href="cidades.html">Cidades e economia</a>.</p></noscript>
+</main>
+<footer class="pe"><p>Wiki de Tr&#234;s Reinos. Os números saem direto dos arquivos do jogo.</p></footer>
+</body>
+</html>
