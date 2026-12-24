@@ -41,7 +41,7 @@
 
   // ---------------- tabelas que ordenam pelo título da coluna
   const valor = td => { if (td.dataset.ordem) return +td.dataset.ordem; const t = td.textContent.trim(), n = parseFloat(t.replace(/\./g, '').replace(',', '.').replace(/[^\d.\-]/g, '')); return td.classList.contains('n') && !isNaN(n) ? n : simples(t); };
-  const raro = { comum: 0, incomum: 1, raro: 2, exotico: 2.5, epico: 3, lendario: 4 };
+  const raro = { comum: 0, incomum: 1, raro: 2, epico: 3, lendario: 4 };
   for (const t of $$('table.ordenavel')) $$('thead th', t).forEach((th, k) => {
     if (!th.textContent.trim()) return; const b = d.createElement('button'); b.type = 'button'; b.append(...th.childNodes); th.append(b);
     b.addEventListener('click', () => {
