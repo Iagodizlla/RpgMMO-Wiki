@@ -85,6 +85,8 @@ th button { all: unset; cursor: pointer; } th button:hover { text-decoration: un
 
 .habilidades { list-style: none; padding: 0; } .habilidades li { margin: 0 0 .9rem; } .habilidades p { margin: 0; } .ativa, .passiva { color: var(--tinta-fraca); font-style: italic; }
 .solta { padding-left: 1.2rem; }
+.ic { display: block; } .comicone { display: inline-flex; align-items: center; gap: .6rem; } .comicone > span { flex: 0 0 40px; display: grid; place-items: center; min-height: 34px; }
+.doitem { display: flex; align-items: center; gap: 1.4rem; } .doitem > .ic { flex: 0 0 auto; max-width: 30vw; height: auto; } .doitem .abre { margin-bottom: 0; }
 .premio { font-size: 1.3rem; } .premio span { color: var(--tinta-fraca); }
 .spoiler { margin: 1rem 0; } .spoiler summary { display: inline-block; padding: .5rem 1.1rem; background: var(--mar-claro); color: #fff; font-weight: 700; border-radius: 4px; cursor: pointer; list-style: none; } .spoiler summary::-webkit-details-marker { display: none; } .spoiler[open] summary { background: none; color: var(--tinta-fraca); padding-left: 0; }
 .filtro { display: flex; flex-wrap: wrap; gap: .8rem 1.4rem; align-items: end; margin: 1.4rem 0; } .filtro label, .painel-do-mapa > label { display: grid; gap: .15rem; color: var(--tinta-fraca); } .filtro input, .filtro select, .painel-do-mapa input[type=search], .painel-do-mapa select { height: 2.6rem; padding: 0 .7rem; font: inherit; color: var(--tinta); background: var(--papel); border: 1px solid var(--linha); border-radius: 4px; } .filtro input { width: min(22rem, 78vw); } .filtro output { padding-bottom: .5rem; color: var(--tinta-fraca); }
