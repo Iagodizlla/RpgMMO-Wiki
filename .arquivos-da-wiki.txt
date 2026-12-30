@@ -1009,7 +1009,9 @@ arquivos/figuras/itens/bagre_assado.svg
 arquivos/figuras/itens/bagre_assado_temperado.svg
 arquivos/figuras/itens/bagre_lodoso.svg
 arquivos/figuras/itens/baleeiro_casco_de_ferro.svg
+arquivos/figuras/itens/banquete_de_dragao.svg
 arquivos/figuras/itens/barra_de_meteoro.svg
+arquivos/figuras/itens/bolo_de_tamaras.svg
 arquivos/figuras/itens/bolsa_sem_fundo.svg
 arquivos/figuras/itens/bomba_de_magma.svg
 arquivos/figuras/itens/bomba_de_ruptura_epica.svg
@@ -1039,6 +1041,8 @@ arquivos/figuras/itens/carne.svg
 arquivos/figuras/itens/carne_assada.svg
 arquivos/figuras/itens/carne_assada_temperado.svg
 arquivos/figuras/itens/carne_de_mamute.svg
+arquivos/figuras/itens/carne_em_brasa.svg
+arquivos/figuras/itens/carne_no_osso.svg
 arquivos/figuras/itens/carne_podre.svg
 arquivos/figuras/itens/carpa_assada.svg
 arquivos/figuras/itens/carpa_assada_temperado.svg
@@ -1053,6 +1057,7 @@ arquivos/figuras/itens/chocalho_do_verme.svg
 arquivos/figuras/itens/cinzas_vivas.svg
 arquivos/figuras/itens/cogumelo_comestivel.svg
 arquivos/figuras/itens/cogumelo_luminoso.svg
+arquivos/figuras/itens/cogumelo_na_areia.svg
 arquivos/figuras/itens/cogumelo_real.svg
 arquivos/figuras/itens/cogumelo_venenoso.svg
 arquivos/figuras/itens/colar_adamante.svg
@@ -1143,6 +1148,8 @@ arquivos/figuras/itens/esporos_toxicos.svg
 arquivos/figuras/itens/essencia_escura.svg
 arquivos/figuras/itens/essencia_fantasma.svg
 arquivos/figuras/itens/estandarte_do_capitao.svg
+arquivos/figuras/itens/fardo_de_raizes.svg
+arquivos/figuras/itens/fardo_real.svg
 arquivos/figuras/itens/ferrao_da_rainha.svg
 arquivos/figuras/itens/ferrao_igneo.svg
 arquivos/figuras/itens/ferrao_paralisante.svg
@@ -1220,6 +1227,7 @@ arquivos/figuras/itens/ovo_de_dragao_terrestre.svg
 arquivos/figuras/itens/ovos_de_aranha.svg
 arquivos/figuras/itens/pa_do_coveiro.svg
 arquivos/figuras/itens/pao.svg
+arquivos/figuras/itens/pao_de_mel.svg
 arquivos/figuras/itens/pedra_de_comando_ruina_01.svg
 arquivos/figuras/itens/pedra_de_comando_ruina_02.svg
 arquivos/figuras/itens/pedra_de_comando_ruina_03.svg
@@ -1280,6 +1288,7 @@ arquivos/figuras/itens/pedra_vulcanica.svg
 arquivos/figuras/itens/peixe_brasa.svg
 arquivos/figuras/itens/peixe_brasa_assado.svg
 arquivos/figuras/itens/peixe_brasa_assado_temperado.svg
+arquivos/figuras/itens/peixe_em_lava.svg
 arquivos/figuras/itens/peixe_prisma.svg
 arquivos/figuras/itens/peixe_prisma_assado.svg
 arquivos/figuras/itens/peixe_prisma_assado_temperado.svg
@@ -1293,6 +1302,7 @@ arquivos/figuras/itens/pele_ignea.svg
 arquivos/figuras/itens/pena_de_fenix.svg
 arquivos/figuras/itens/penas_de_harpia_epicas.svg
 arquivos/figuras/itens/perola_negra.svg
+arquivos/figuras/itens/petisco_de_aranha.svg
 arquivos/figuras/itens/po_brilhante.svg
 arquivos/figuras/itens/po_de_atordoamento.svg
 arquivos/figuras/itens/po_do_rei_das_fadas.svg
@@ -1316,6 +1326,7 @@ arquivos/figuras/itens/presas_de_gelo.svg
 arquivos/figuras/itens/presas_de_lobo.svg
 arquivos/figuras/itens/presas_pequenas.svg
 arquivos/figuras/itens/prisma_da_rainha.svg
+arquivos/figuras/itens/raiz_com_mel.svg
 arquivos/figuras/itens/raiz_gelada.svg
 arquivos/figuras/itens/raposa_de_luz.svg
 arquivos/figuras/itens/redea_de_vidro.svg
@@ -1344,6 +1355,7 @@ arquivos/figuras/itens/trapos.svg
 arquivos/figuras/itens/treno_de_gelo.svg
 arquivos/figuras/itens/truta_assada.svg
 arquivos/figuras/itens/truta_assada_temperado.svg
+arquivos/figuras/itens/truta_com_mel.svg
 arquivos/figuras/itens/truta_de_gelo.svg
 arquivos/figuras/itens/vara_de_ferro.svg
 arquivos/figuras/itens/vara_de_galho.svg
@@ -1802,7 +1814,9 @@ itens/bagre-assado-temperado.html
 itens/bagre-assado.html
 itens/bagre-lodoso.html
 itens/baleeiro-casco-de-ferro.html
+itens/banquete-de-dragao.html
 itens/barra-de-meteoro.html
+itens/bolo-de-tamaras.html
 itens/bolsa-sem-fundo.html
 itens/bomba-de-magma.html
 itens/bomba-de-ruptura-epica.html
@@ -1831,6 +1845,8 @@ itens/carapaca-grossa.html
 itens/carne-assada-temperado.html
 itens/carne-assada.html
 itens/carne-de-mamute.html
+itens/carne-em-brasa.html
+itens/carne-no-osso.html
 itens/carne-podre.html
 itens/carne.html
 itens/carpa-assada-temperado.html
@@ -1846,6 +1862,7 @@ itens/chocalho-do-verme.html
 itens/cinzas-vivas.html
 itens/cogumelo-comestivel.html
 itens/cogumelo-luminoso.html
+itens/cogumelo-na-areia.html
 itens/cogumelo-real.html
 itens/cogumelo-venenoso.html
 itens/colar-adamante.html
@@ -1936,6 +1953,8 @@ itens/esporos.html
 itens/essencia-escura.html
 itens/essencia-fantasma.html
 itens/estandarte-do-capitao.html
+itens/fardo-de-raizes.html
+itens/fardo-real.html
 itens/ferrao-da-rainha.html
 itens/ferrao-igneo.html
 itens/ferrao-paralisante.html
@@ -2013,12 +2032,14 @@ itens/ovo-de-dragao-terrestre.html
 itens/ovo-de-dragao.html
 itens/ovos-de-aranha.html
 itens/pa-do-coveiro.html
+itens/pao-de-mel.html
 itens/pao.html
 itens/pedra-do-pedagio.html
 itens/pedra-vulcanica.html
 itens/peixe-brasa-assado-temperado.html
 itens/peixe-brasa-assado.html
 itens/peixe-brasa.html
+itens/peixe-em-lava.html
 itens/peixe-prisma-assado-temperado.html
 itens/peixe-prisma-assado.html
 itens/peixe-prisma.html
@@ -2032,6 +2053,7 @@ itens/pele.html
 itens/pena-de-fenix.html
 itens/penas-de-harpia-epicas.html
 itens/perola-negra.html
+itens/petisco-de-aranha.html
 itens/po-brilhante.html
 itens/po-de-atordoamento.html
 itens/po-do-rei-das-fadas.html
@@ -2055,6 +2077,7 @@ itens/presas-de-gelo.html
 itens/presas-de-lobo.html
 itens/presas-pequenas.html
 itens/prisma-da-rainha.html
+itens/raiz-com-mel.html
 itens/raiz-gelada.html
 itens/raposa-de-luz.html
 itens/redea-de-vidro.html
@@ -2083,6 +2106,7 @@ itens/trapos.html
 itens/treno-de-gelo.html
 itens/truta-assada-temperado.html
 itens/truta-assada.html
+itens/truta-com-mel.html
 itens/truta-de-gelo.html
 itens/vara-de-ferro.html
 itens/vara-de-galho.html
